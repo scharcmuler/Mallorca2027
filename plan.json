@@ -4,7 +4,10 @@
   "stand": "30.12.2026",
   "unterkunft": {
     "name": "Can Picafort",
-    "pos": [39.7656, 3.1564]
+    "pos": [
+      39.7656,
+      3.1564
+    ]
   },
   "hinweise": [
     {
@@ -21,93 +24,95 @@
       "kurz": "Sa 2.",
       "tag": "2027-01-02",
       "datum": "Samstag, 2. Januar",
-      "titel": "Palma",
+      "titel": "Südküste und Palma",
       "karte": "Palma",
-      "vorschau": "Kathedrale, Altstadt, Burg, Abendessen",
+      "vorschau": "Cala Pi, Playa de Palma, Altstadt",
       "farbe": "#c8401f",
-      "titelbild": "bilder/bellver.jpg",
-      "schild": [39.46, 2.68],
-      "ausschnitt": "stopps",
+      "titelbild": "bilder/kathedrale.jpg",
+      "schild": [
+        39.46,
+        2.68
+      ],
       "fakten": [
-        "130 km Auto",
-        "gut 2 Std. Fahrzeit",
+        "171 km Auto",
+        "gut 3 Std. Fahrzeit",
+        "ohne Cala Pi 140 km, gut 2 Std.",
         "17 °C, etwas Niesel möglich"
       ],
       "stopps": [
         {
-          "zeit": "10:00",
-          "titel": "Kathedrale La Seu",
-          "pos": [39.5675, 2.6482],
-          "text": "Um 9 Uhr in Can Picafort los. Zuerst hierher, denn samstags ist eventuell schon um 14:15 Uhr Schluss und sonntags ist zu.",
+          "zeit": "11:00",
+          "titel": "Extra: Cala Pi",
+          "pos": [
+            39.3625,
+            2.835
+          ],
+          "text": "Schmale Bucht zwischen hohen Felsen mit türkisem Wasser. Gegen 9:30 Uhr losfahren. Zum Strand führen rund 150 Stufen, von oben ist der Blick auch toll.",
+          "bild": {
+            "datei": "bilder/cala-pi.jpg",
+            "foto": "mateu mulet",
+            "lizenz": "CC BY 3.0",
+            "quelle": "https://commons.wikimedia.org/wiki/File:Cala_Pi_Mallorca_-_panoramio.jpg"
+          },
+          "weg": [
+            39.364,
+            2.8355
+          ]
+        },
+        {
+          "zeit": "12:30",
+          "titel": "Playa de Palma und Megapark",
+          "pos": [
+            39.5085,
+            2.7475
+          ],
+          "text": "Einmal durch die Ballermann-Gegend laufen: Promenade, Megapark von außen, Schinkenstraße mit dem Bierkönig.",
+          "bild": {
+            "datei": "bilder/playa-de-palma.jpg",
+            "foto": "Olaf Tausch",
+            "lizenz": "CC BY 3.0",
+            "quelle": "https://commons.wikimedia.org/wiki/File:Platja_de_Palma_Luftbild_02.JPG"
+          },
+          "weg": [
+            39.508,
+            2.7475
+          ]
+        },
+        {
+          "zeit": "14:30",
+          "titel": "Palma: Altstadt und Abendessen",
+          "pos": [
+            39.5675,
+            2.6482
+          ],
+          "text": "Nachmittag und Abend ohne festes Programm. Durch die Stadt treiben lassen und dort zu Abend essen. Ideen stehen unten.",
           "bild": {
             "datei": "bilder/kathedrale.jpg",
             "foto": "Javier Perez Montes",
             "lizenz": "CC BY-SA 4.0",
             "quelle": "https://commons.wikimedia.org/wiki/File:Catedral_de_Palma_de_Mallorca_01.jpg"
           },
-          "weg": [39.5672, 2.65]
-        },
-        {
-          "zeit": "11:30",
-          "titel": "Altstadt und Arabische Bäder",
-          "pos": [39.5668, 2.651],
-          "text": "Durch die Gassen hinter der Kathedrale bummeln, Innenhöfe anschauen, Kaffeepause.",
-          "bild": {
-            "datei": "bilder/baeder.jpg",
-            "foto": "Adrian Tync",
-            "lizenz": "CC BY-SA 4.0",
-            "quelle": "https://commons.wikimedia.org/wiki/File:Palma_Banys_%C3%80rabs.jpg"
-          },
-          "kurz": "Arabische Bäder",
-          "weg": false
-        },
-        {
-          "zeit": "12:45",
-          "titel": "Mercat de l’Olivar",
-          "pos": [39.5739, 2.6535],
-          "text": "Markthalle mit Tapas-Ständen. Gegen 14:30 Uhr machen viele Stände zu.",
-          "bild": {
-            "datei": "bilder/olivar.jpg",
-            "foto": "Lojwe",
-            "lizenz": "CC BY-SA 3.0",
-            "quelle": "https://commons.wikimedia.org/wiki/File:Mercat_de_l%27Olivar.JPG"
-          },
-          "weg": [39.5737, 2.653]
-        },
-        {
-          "zeit": "15:00",
-          "titel": "Castell de Bellver",
-          "pos": [39.5639, 2.6188],
-          "text": "Runde Burg mit Blick über die ganze Bucht. Samstags bis 18 Uhr offen, Eintritt 4 €.",
-          "bild": {
-            "datei": "bilder/bellver.jpg",
-            "foto": "Poniol60",
-            "lizenz": "gemeinfrei",
-            "quelle": "https://commons.wikimedia.org/wiki/File:Castillo_de_Bellver.jpg"
-          },
-          "weg": [39.5645, 2.62]
-        },
-        {
-          "zeit": "18:30",
-          "titel": "Santa Catalina: Abendessen",
-          "pos": [39.5735, 2.6337],
-          "text": "Das Essen zur Silberhochzeit im Restaurantviertel. Vorher reservieren, im Januar haben einige Lokale Pause.",
-          "bild": {
-            "datei": "bilder/santa-catalina.jpg",
-            "foto": "Chixoy",
-            "lizenz": "CC BY-SA 3.0",
-            "quelle": "https://commons.wikimedia.org/wiki/File:Carrer_de_Soler%2C_barri_de_Santa_Catalina.JPG"
-          },
-          "kurz": "Santa Catalina",
-          "weg": [39.5735, 2.6335]
+          "weg": [
+            39.5672,
+            2.65
+          ]
         }
       ],
       "hinweise": [
         {
-          "titel": "Vorher erledigen",
+          "titel": "Ideen für Palma, ganz nach Lust",
           "punkte": [
-            "Tisch für sechs reservieren",
-            "Tickets für die Kathedrale online holen"
+            "**Kathedrale:** von außen immer schön. Wer rein will, lässt Cala Pi weg, denn samstags ist eventuell schon um 14:15 Uhr Schluss.",
+            "**Altstadt:** Gassen und Innenhöfe hinter der Kathedrale, Geschäfte, Kaffeepause.",
+            "**Castell de Bellver:** Burg mit Blick über die Bucht, samstags bis 18 Uhr, 4 €.",
+            "**Abendessen:** Santa Catalina ist das Restaurantviertel. Für sechs vorher reservieren."
+          ]
+        },
+        {
+          "titel": "Gut zu wissen",
+          "punkte": [
+            "**Megapark:** im Winter zu, also nur von außen. Der Biergarten im Bierkönig soll ab 10 Uhr offen sein.",
+            "**Minigolf:** Die Anlage neben dem Megapark hat für immer geschlossen. Golf Fantasia in Palmanova hat im Winter vermutlich Pause, Nachfragen unter +34 971 13 50 40."
           ]
         }
       ]
@@ -117,36 +122,48 @@
       "kurz": "So 3.",
       "tag": "2027-01-03",
       "datum": "Sonntag, 3. Januar",
-      "titel": "Alcúdia und Ostküste",
+      "titel": "Drachenhöhlen und Ostküste",
       "karte": "Ostküste",
-      "vorschau": "Markt, Drachenhöhlen, Strand",
+      "vorschau": "Hafenmarkt, Drachenhöhlen, Strand",
       "farbe": "#1668c4",
-      "schild": [39.6, 3.265],
+      "schild": [
+        39.6,
+        3.265
+      ],
       "fakten": [
-        "125 km Auto",
-        "knapp 2,5 Std. Fahrzeit",
+        "104 km Auto",
+        "knapp 2 Std. Fahrzeit",
+        "gegen 16 Uhr zurück, ohne Strand gegen 14:45 Uhr",
         "13 °C, Regen möglich"
       ],
       "stopps": [
         {
-          "zeit": "09:30",
-          "titel": "Alcúdia: Markt und Stadtmauer",
-          "pos": [39.8519, 3.1226],
-          "text": "Sonntags ist bis etwa 13:30 Uhr Markt. Danach eine Runde auf der alten Stadtmauer.",
+          "zeit": "10:30",
+          "titel": "Porto Cristo: Markt am Hafen",
+          "pos": [
+            39.5412,
+            3.3365
+          ],
+          "text": "Kleiner Sonntagsmarkt an der Promenade, bis etwa 13 Uhr. Er liegt direkt vor den Höhlen. Um 9:45 Uhr losfahren reicht.",
           "bild": {
-            "datei": "bilder/alcudia.jpg",
-            "foto": "Antonio De Lorenzo (Kufoleto)",
-            "lizenz": "CC BY 2.5",
-            "quelle": "https://commons.wikimedia.org/wiki/File:Alcudia%2C_en_Mallorca_%28Baleares%2C_Espa%C3%B1a%29.jpg"
+            "datei": "bilder/porto-cristo.jpg",
+            "foto": "Steffen Mokosch",
+            "lizenz": "CC BY-SA 4.0",
+            "quelle": "https://commons.wikimedia.org/wiki/File:Porto_Cristo_harbour_glass-bottom_catamarans_off-season_December_2025.jpg"
           },
-          "kurz": "Alcúdia",
-          "weg": [39.852, 3.123]
+          "weg": [
+            39.541,
+            3.3375
+          ]
         },
         {
-          "zeit": "14:00",
+          "zeit": "12:00",
           "titel": "Coves del Drach",
-          "pos": [39.5358, 3.331],
-          "text": "Tropfsteinhöhlen mit unterirdischem See und Livemusik. Feste Einlasszeiten: 10:30, 12:00, 14:00 und 15:30 Uhr. Online 18,50 €, vor Ort 19,50 €. Um 12:15 Uhr in Alcúdia losfahren.",
+          "pos": [
+            39.5358,
+            3.331
+          ],
+          "text": "Tropfsteinhöhlen mit unterirdischem See und Livemusik, dauert rund eine Stunde. Online 18,50 €, vor Ort 19,50 €. Danach Mittagessen in Porto Cristo.",
           "bild": {
             "datei": "bilder/drach.jpg",
             "foto": "skellner (Flickr)",
@@ -155,36 +172,32 @@
           }
         },
         {
-          "zeit": "15:45",
-          "titel": "Cala Agulla",
-          "pos": [39.7197, 3.4487],
-          "text": "Heller Sandstrand zwischen Pinien, im Januar fast leer. Perfekt zum Spazieren.",
+          "zeit": "14:45",
+          "titel": "Extra: Cala Agulla",
+          "pos": [
+            39.7197,
+            3.4487
+          ],
+          "text": "Heller Sandstrand zwischen Pinien, im Januar fast leer. Nur bei gutem Wetter und Lust, sonst direkt heim.",
           "bild": {
             "datei": "bilder/cala-agulla.jpg",
             "foto": "Olaf Tausch",
             "lizenz": "CC BY-SA 3.0",
             "quelle": "https://commons.wikimedia.org/wiki/File:Cala_Agulla_01.jpg"
           }
-        },
-        {
-          "zeit": "17:00",
-          "titel": "Artà",
-          "pos": [39.6943, 3.35],
-          "text": "Kleine Altstadt mit Burgkirche. Bei Regen länger bleiben und den Strand kürzen.",
-          "bild": {
-            "datei": "bilder/arta.jpg",
-            "foto": "Olaf Tausch",
-            "lizenz": "CC BY 3.0",
-            "quelle": "https://commons.wikimedia.org/wiki/File:Art%C3%A1%2C_en_Baleares_%28Espa%C3%B1a%29.jpg"
-          },
-          "weg": [39.694, 3.35]
         }
       ],
       "hinweise": [
         {
           "titel": "Vorher erledigen",
           "punkte": [
-            "Höhlentickets für 14 Uhr online kaufen"
+            "Höhlentickets für 12 Uhr online kaufen"
+          ]
+        },
+        {
+          "titel": "Und der Markt in Alcúdia?",
+          "punkte": [
+            "Der ist größer, liegt aber in der anderen Richtung. Er läuft auch **dienstags bis etwa 13:30 Uhr**, also an eurem Radtag. Dann ist er ein kurzer Abstecher."
           ]
         }
       ]
@@ -196,107 +209,95 @@
       "datum": "Montag, 4. Januar",
       "titel": "Serra de Tramuntana",
       "karte": "Tramuntana",
-      "vorschau": "Bergdörfer, Panoramastraße, Stauseen",
+      "vorschau": "Valldemossa, Deià, Sóller, Hafen",
       "farbe": "#1b8251",
       "drehung3d": -25,
-      "schild": [39.87, 2.68],
+      "schild": [
+        39.87,
+        2.68
+      ],
       "fakten": [
-        "rund 160 km Auto",
-        "gut 3 Std. Fahrzeit",
+        "162 km Auto",
+        "knapp 3 Std. Fahrzeit",
+        "gegen 16:30 Uhr zurück",
         "13 °C am Meer, oben kälter und windig"
       ],
       "stopps": [
         {
-          "zeit": "09:30",
+          "zeit": "10:00",
           "titel": "Valldemossa",
-          "pos": [39.7088, 2.6216],
-          "text": "Das schönste Bergdorf der Insel, bekannt durch Chopin. Spätestens um 8:30 Uhr losfahren. Probiert die Coca de patata, ein süßes Kartoffelgebäck.",
+          "pos": [
+            39.7088,
+            2.6216
+          ],
+          "text": "Bergdorf mit Steingassen, bekannt durch Chopin. Gegen 9 Uhr losfahren. Probiert die Coca de patata, ein süßes Kartoffelgebäck.",
           "bild": {
             "datei": "bilder/valldemossa.jpg",
             "foto": "Abrget47j",
             "lizenz": "CC BY-SA 3.0",
             "quelle": "https://commons.wikimedia.org/wiki/File:Valdemosa%2C_en_Baleares_%28Espa%C3%B1a%29.jpg"
           },
-          "weg": [39.7125, 2.6225]
+          "weg": [
+            39.7125,
+            2.6225
+          ]
         },
         {
-          "zeit": "11:15",
-          "titel": "Aussicht Son Marroig",
-          "pos": [39.7512, 2.629],
-          "text": "Blick auf die Felsnase Sa Foradada mit dem Loch im Stein. Kurzer Fotostopp.",
-          "bild": {
-            "datei": "bilder/son-marroig.jpg",
-            "foto": "Antonio De Lorenzo (Kufoleto)",
-            "lizenz": "CC BY 2.5",
-            "quelle": "https://commons.wikimedia.org/wiki/File:Foradada_sunset_marroig_1.JPG"
-          },
-          "kurz": "Son Marroig",
-          "weg": [39.7523, 2.6298]
-        },
-        {
-          "zeit": "12:00",
+          "zeit": "11:30",
           "titel": "Deià",
-          "pos": [39.7479, 2.6487],
-          "text": "Künstlerdorf am Hang. Hoch zur Kirche, von dort seht ihr bis zum Meer.",
+          "pos": [
+            39.7479,
+            2.6487
+          ],
+          "text": "Künstlerdorf am Hang. Hoch zur Kirche, von dort seht ihr bis zum Meer. Schon die Küstenstraße dorthin ist ein Highlight.",
           "bild": {
             "datei": "bilder/deia.jpg",
             "foto": "Fr. Diana Korn",
             "lizenz": "CC BY-SA 4.0",
             "quelle": "https://commons.wikimedia.org/wiki/File:Dey%C3%A1%2C_en_Baleares_%28Espa%C3%B1a%29.jpg"
           },
-          "weg": [39.748, 2.6485]
+          "weg": [
+            39.748,
+            2.6485
+          ]
         },
         {
-          "zeit": "13:00",
+          "zeit": "12:45",
           "titel": "Sóller",
-          "pos": [39.7664, 2.7148],
-          "text": "Mittagessen auf der Plaça und mit der alten Tram zum Hafen. Der Zug aus Palma pausiert bis Ende Januar.",
+          "pos": [
+            39.7664,
+            2.7148
+          ],
+          "text": "Mittagessen auf der Plaça, wo die alte Tram direkt vorbeifährt.",
           "bild": {
             "datei": "bilder/soller.jpg",
             "foto": "Isiwal",
             "lizenz": "CC BY-SA 4.0",
             "quelle": "https://commons.wikimedia.org/wiki/File:S%C3%B3ller_Tranvia_de_S%C3%B3ller-4338.jpg"
           },
-          "weg": [39.7665, 2.715]
+          "weg": [
+            39.7665,
+            2.715
+          ]
         },
         {
-          "zeit": "15:15",
-          "titel": "Fornalutx",
-          "pos": [39.7824, 2.7411],
-          "text": "Steinhäuser, Treppengassen und Orangenbäume. Eine halbe Stunde reicht.",
+          "zeit": "14:30",
+          "titel": "Port de Sóller",
+          "pos": [
+            39.7975,
+            2.6935
+          ],
+          "text": "Runde Hafenbucht mit Promenade und Leuchttürmen. Kaffee am Wasser, dann gemütlich heim.",
           "bild": {
-            "datei": "bilder/fornalutx.jpg",
-            "foto": "Paucabot",
-            "lizenz": "CC BY-SA 3.0",
-            "quelle": "https://commons.wikimedia.org/wiki/File:Fornalutx-cropped.jpeg"
+            "datei": "bilder/port-soller.jpg",
+            "foto": "Marc Ryckaert",
+            "lizenz": "CC BY 3.0",
+            "quelle": "https://commons.wikimedia.org/wiki/File:Port_de_Soller_R17.jpg"
           },
-          "weg": [39.7825, 2.741]
-        },
-        {
-          "zeit": "16:00",
-          "titel": "Cúber-Stausee",
-          "pos": [39.7873, 2.7969],
-          "text": "Auf rund 750 Metern zwischen den höchsten Bergen der Insel. Kurzer Spaziergang am Ufer.",
-          "bild": {
-            "datei": "bilder/cuber.jpg",
-            "foto": "H. Zell",
-            "lizenz": "CC BY-SA 3.0",
-            "quelle": "https://commons.wikimedia.org/wiki/File:Embassament_de_C%C3%BAber.jpg"
-          },
-          "weg": [39.7855, 2.7925]
-        },
-        {
-          "zeit": "17:00",
-          "titel": "Kloster Lluc",
-          "pos": [39.8214, 2.8846],
-          "text": "Letzter Stopp vor der Dunkelheit, die gegen 17:40 Uhr kommt. Wenn es spät wird, einfach weglassen.",
-          "bild": {
-            "datei": "bilder/lluc.jpg",
-            "foto": "Isiwal",
-            "lizenz": "CC BY-SA 3.0",
-            "quelle": "https://commons.wikimedia.org/wiki/File:Mallorca_Lluc_monastery_fountain_entrance.jpg"
-          },
-          "weg": [39.8215, 2.8845]
+          "weg": [
+            39.7955,
+            2.6945
+          ]
         }
       ],
       "hinweise": [
@@ -304,7 +305,8 @@
           "titel": "Gut zu wissen",
           "punkte": [
             "Warme Jacken einpacken",
-            "Sa Calobra passt nur, wenn ihr dafür Valldemossa und Deià streicht"
+            "**Tram zum Hafen:** fährt stündlich ab Sóller, 10 € pro Person und Strecke. Mit dem Auto sind es gut 10 Minuten.",
+            "**Wer noch mehr Berge will:** Zurück über den Cúber-Stausee und Kloster Lluc. Das dauert deutlich länger und lohnt nur bei gutem Wetter."
           ]
         }
       ]
@@ -320,7 +322,10 @@
       "farbe": "#b3247c",
       "titelbild": "bilder/es-colomer.jpg",
       "drehung3d": 20,
-      "schild": [39.995, 3.08],
+      "schild": [
+        39.995,
+        3.08
+      ],
       "ausschnitt": "stopps",
       "modus": "rad",
       "fakten": [
@@ -333,13 +338,19 @@
           "zeit": "09:00",
           "titel": "Port d’Alcúdia: Räder holen",
           "kurz": "Wheels Sport",
-          "pos": [39.8356, 3.1181],
+          "pos": [
+            39.8356,
+            3.1181
+          ],
           "text": "Wheels Sport, Av. Nicolau Riera Marsà 2, rund 15 Minuten mit dem Auto. Auto dort stehen lassen, Sättel einstellen und Licht prüfen. Start gegen 9:30 Uhr, die ersten 11 km sind flach an der Bucht entlang."
         },
         {
           "zeit": "10:15",
           "titel": "Port de Pollença: Kaffeepause",
-          "pos": [39.9071, 3.0826],
+          "pos": [
+            39.9071,
+            3.0826
+          ],
           "text": "Kurzer Stopp an der Promenade. Wasser auffüllen und Essen kaufen, danach geht es in den ersten Anstieg.",
           "bild": {
             "datei": "bilder/port-pollenca.jpg",
@@ -352,7 +363,10 @@
         {
           "zeit": "11:00",
           "titel": "Mirador Es Colomer",
-          "pos": [39.931, 3.1124],
+          "pos": [
+            39.931,
+            3.1124
+          ],
           "text": "Der erste Anstieg: gut 3 km mit rund 6 %. Oben die berühmteste Aussicht der Insel. Hier warten alle aufeinander.",
           "bild": {
             "datei": "bilder/es-colomer.jpg",
@@ -361,12 +375,18 @@
             "quelle": "https://commons.wikimedia.org/wiki/File:Es_Cap_de_Formentor%2C_Serra_de_Tramuntana%2C_Pollen%C3%A7a%2C_Mallorca.JPG"
           },
           "kurz": "Es Colomer",
-          "weg": [39.9285, 3.1113]
+          "weg": [
+            39.9285,
+            3.1113
+          ]
         },
         {
           "zeit": "11:20",
           "titel": "Extra: Talaia d’Albercutx",
-          "pos": [39.9288, 3.1172],
+          "pos": [
+            39.9288,
+            3.1172
+          ],
           "text": "Alter Wachturm mit Rundumblick. Der Abstecher hat 10 bis 14 % und rauen Belag, also nur für die Sportlichen. Die anderen genießen solange die Aussicht.",
           "bild": {
             "datei": "bilder/albercutx.jpg",
@@ -380,7 +400,10 @@
         {
           "zeit": "12:15",
           "titel": "Platja de Formentor",
-          "pos": [39.9275, 3.1375],
+          "pos": [
+            39.9275,
+            3.1375
+          ],
           "text": "Pinienstrand mit türkisem Wasser, Pause mit Picknick. Danach gibt es kein Wasser mehr. Wem es reicht, der dreht hier um: dann sind es rund 40 km.",
           "bild": {
             "datei": "bilder/platja-formentor.jpg",
@@ -388,20 +411,32 @@
             "lizenz": "CC BY 2.5",
             "quelle": "https://commons.wikimedia.org/wiki/File:Platja_formentor_talaia.JPG"
           },
-          "weg": [39.929, 3.1345]
+          "weg": [
+            39.929,
+            3.1345
+          ]
         },
         {
           "zeit": "12:50",
           "titel": "Extra: Cala Murta",
-          "pos": [39.9392, 3.183],
+          "pos": [
+            39.9392,
+            3.183
+          ],
           "text": "Ruhige Kiesbucht im Wald, zu Fuß ein Abstecher von der Straße. Wenn die Zeit knapp ist, auslassen.",
-          "weg": [39.945, 3.179],
+          "weg": [
+            39.945,
+            3.179
+          ],
           "kurz": "Cala Murta"
         },
         {
           "zeit": "13:30",
           "titel": "Leuchtturm",
-          "pos": [39.9613, 3.2126],
+          "pos": [
+            39.9613,
+            3.2126
+          ],
           "text": "Nach dem Tunnel das Ziel: Steilküste auf drei Seiten, bei klarer Sicht bis Menorca. Das Café kann im Winter zu sein. Spätestens um 14:15 Uhr zurück, es sind 31 km bis zum Laden.",
           "bild": {
             "datei": "bilder/leuchtturm.jpg",
@@ -409,13 +444,19 @@
             "lizenz": "CC BY 3.0",
             "quelle": "https://commons.wikimedia.org/wiki/File:Leuchtturm_am_Cap_Formentor_-_panoramio.jpg"
           },
-          "weg": [39.9613, 3.2125]
+          "weg": [
+            39.9613,
+            3.2125
+          ]
         },
         {
           "zeit": "16:30",
           "titel": "Räder abgeben in Port d’Alcúdia",
           "kurz": "Ziel",
-          "pos": [39.8362, 3.12],
+          "pos": [
+            39.8362,
+            3.12
+          ],
           "weg": false,
           "text": "Laut Website hat der Laden mittags zu und wieder von 16 bis 19 Uhr offen. Gegen 17:40 Uhr wird es dunkel."
         }
@@ -442,6 +483,7 @@
           "punkte": [
             "Online-Preise für einen Tag, Stand 30.12. Helme und Pedale vor Ort klären.",
             "**Vorher kurz anrufen:** Wheels Sport, +34 971 891 419. Fragen, ob am 5.1. offen ist und vier E-Rennräder da sind.",
+            "**Markt in Alcúdia:** dienstags bis etwa 13:30 Uhr in der Altstadt. Kurzer Abstecher am Anfang, wenn ihr Lust habt.",
             "**E-Rennräder:** Akku mit 353 Wh. Auf dem flachen Stück sparsam fahren, dann reicht er für die Berge.",
             "**Wenn das Wetter kippt:** Die Straße ist im Winter für Autos frei, dann fahrt ihr dieselben Stopps mit dem Mietwagen ab."
           ]
