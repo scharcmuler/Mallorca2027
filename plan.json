@@ -324,16 +324,23 @@
       "ausschnitt": "stopps",
       "modus": "rad",
       "fakten": [
-        "40 km Rad",
-        "rund 1.040 Höhenmeter",
-        "15 °C, wohl trocken"
+        "62 km Rad",
+        "rund 1.100 Höhenmeter",
+        "14 °C, trocken laut Prognose"
       ],
       "stopps": [
         {
           "zeit": "09:00",
-          "titel": "Port de Pollença: Räder holen",
+          "titel": "Port d’Alcúdia: Räder holen",
+          "kurz": "Wheels Sport",
+          "pos": [39.8356, 3.1181],
+          "text": "Wheels Sport, Av. Nicolau Riera Marsà 2, rund 15 Minuten mit dem Auto. Auto dort stehen lassen, Sättel einstellen und Licht prüfen. Start gegen 9:30 Uhr, die ersten 11 km sind flach an der Bucht entlang."
+        },
+        {
+          "zeit": "10:15",
+          "titel": "Port de Pollença: Kaffeepause",
           "pos": [39.9071, 3.0826],
-          "text": "Etwa 30 Minuten Autofahrt, Auto stehen lassen. Sättel einstellen, Licht prüfen, Wasser und Essen einpacken. Start gegen 9:45 Uhr.",
+          "text": "Kurzer Stopp an der Promenade. Wasser auffüllen und Essen kaufen, danach geht es in den ersten Anstieg.",
           "bild": {
             "datei": "bilder/port-pollenca.jpg",
             "foto": "originalpickaxe",
@@ -343,7 +350,7 @@
           "kurz": "Port de Pollença"
         },
         {
-          "zeit": "10:30",
+          "zeit": "11:00",
           "titel": "Mirador Es Colomer",
           "pos": [39.931, 3.1124],
           "text": "Der erste Anstieg: gut 3 km mit rund 6 %. Oben die berühmteste Aussicht der Insel. Hier warten alle aufeinander.",
@@ -357,7 +364,7 @@
           "weg": [39.9285, 3.1113]
         },
         {
-          "zeit": "11:00",
+          "zeit": "11:20",
           "titel": "Extra: Talaia d’Albercutx",
           "pos": [39.9288, 3.1172],
           "text": "Alter Wachturm mit Rundumblick. Der Abstecher hat 10 bis 14 % und rauen Belag, also nur für die Sportlichen. Die anderen genießen solange die Aussicht.",
@@ -371,10 +378,10 @@
           "weg": false
         },
         {
-          "zeit": "11:45",
+          "zeit": "12:15",
           "titel": "Platja de Formentor",
           "pos": [39.9275, 3.1375],
-          "text": "Pinienstrand mit türkisem Wasser, Pause mit Picknick. Danach gibt es kein Wasser mehr. Wem es reicht, der dreht hier um: dann sind es rund 18 km.",
+          "text": "Pinienstrand mit türkisem Wasser, Pause mit Picknick. Danach gibt es kein Wasser mehr. Wem es reicht, der dreht hier um: dann sind es rund 40 km.",
           "bild": {
             "datei": "bilder/platja-formentor.jpg",
             "foto": "Antonio De Lorenzo (Kufoleto), Marina Ventayol",
@@ -384,17 +391,18 @@
           "weg": [39.929, 3.1345]
         },
         {
-          "zeit": "12:45",
-          "titel": "Cala Murta",
+          "zeit": "12:50",
+          "titel": "Extra: Cala Murta",
           "pos": [39.9392, 3.183],
           "text": "Ruhige Kiesbucht im Wald, zu Fuß ein Abstecher von der Straße. Wenn die Zeit knapp ist, auslassen.",
-          "weg": [39.945, 3.179]
+          "weg": [39.945, 3.179],
+          "kurz": "Cala Murta"
         },
         {
           "zeit": "13:30",
           "titel": "Leuchtturm",
           "pos": [39.9613, 3.2126],
-          "text": "Nach dem Tunnel das Ziel: Steilküste auf drei Seiten, bei klarer Sicht bis Menorca. Das Café kann im Winter zu sein. Um 14:15 Uhr zurück.",
+          "text": "Nach dem Tunnel das Ziel: Steilküste auf drei Seiten, bei klarer Sicht bis Menorca. Das Café kann im Winter zu sein. Spätestens um 14:15 Uhr zurück, es sind 31 km bis zum Laden.",
           "bild": {
             "datei": "bilder/leuchtturm.jpg",
             "foto": "Ralf Houven",
@@ -404,32 +412,37 @@
           "weg": [39.9613, 3.2125]
         },
         {
-          "zeit": "16:15",
-          "titel": "Zurück in Port de Pollença",
-          "pos": [39.909, 3.085],
-          "text": "Räder abgeben und Kaffee an der Promenade. Abends ziehen in vielen Orten die Heiligen Drei Könige ein, die Uhrzeit bitte vor Ort prüfen.",
+          "zeit": "16:30",
+          "titel": "Räder abgeben in Port d’Alcúdia",
           "kurz": "Ziel",
-          "weg": false
+          "pos": [39.8362, 3.12],
+          "weg": false,
+          "text": "Laut Website hat der Laden mittags zu und wieder von 16 bis 19 Uhr offen. Gegen 17:40 Uhr wird es dunkel."
         }
       ],
       "hinweise": [
         {
           "titel": "Was die Räder kosten",
-          "gross": "ca. 250 bis 430 €",
-          "text": "für alle sechs, also etwa 40 bis 70 € pro Person",
+          "gross": "220 €",
+          "text": "für alle sechs, also rund 37 € pro Person",
           "zeilen": [
             [
-              "E-Bike, 1 Tag",
-              "35 bis 65 €"
+              "1 Rennrad (Orbea Orca)",
+              "30 €"
             ],
             [
-              "Rennrad, 1 Tag",
-              "45 bis 75 €"
+              "4 E-Rennräder (Orbea Gain)",
+              "160 €"
+            ],
+            [
+              "1 Tiefeinsteiger (Riese & Müller Nevo5)",
+              "30 €"
             ]
           ],
           "punkte": [
-            "Gerechnet mit 2 E-Bikes und 4 Rennrädern. Helme extra erfragen.",
-            "**Zuerst anfragen:** Bike Island in Port de Pollença, im Winter laut Verzeichnis täglich 9 bis 17 Uhr, +34 676 607 822.",
+            "Online-Preise für einen Tag, Stand 30.12. Helme und Pedale vor Ort klären.",
+            "**Vorher kurz anrufen:** Wheels Sport, +34 971 891 419. Fragen, ob am 5.1. offen ist und vier E-Rennräder da sind.",
+            "**E-Rennräder:** Akku mit 353 Wh. Auf dem flachen Stück sparsam fahren, dann reicht er für die Berge.",
             "**Wenn das Wetter kippt:** Die Straße ist im Winter für Autos frei, dann fahrt ihr dieselben Stopps mit dem Mietwagen ab."
           ]
         }
